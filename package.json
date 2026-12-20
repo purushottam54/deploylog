@@ -1,0 +1,23 @@
+{
+  "name": "deploylog",
+  "version": "1.0.0",
+  "description": "Full-stack MERN application developed for the Frigga Cloud Software Developer Intern assessment.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/purushottam54/deploylog.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/purushottam54/deploylog/issues"
+  },
+  "homepage": "https://github.com/purushottam54/deploylog#readme"
+}
